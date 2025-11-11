@@ -1,0 +1,18 @@
+names:
+- fist
+- index_left
+- index_right
+- open_palm
+- point
+- thumbs_down
+- thumbs_up
+nc: 7
+roboflow:
+  license: CC BY 4.0
+  project: hand-gesture-recognition-dpks9
+  url: https://universe.roboflow.com/khanh18/hand-gesture-recognition-dpks9/dataset/2
+  version: 2
+  workspace: khanh18
+test: ../test/images
+train: ../train/images
+val: ../valid/images
